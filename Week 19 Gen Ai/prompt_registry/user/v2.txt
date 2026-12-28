@@ -1,0 +1,3 @@
+
+Explain {topic} for a beginner
+with a practical example.
